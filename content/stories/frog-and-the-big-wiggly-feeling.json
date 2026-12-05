@@ -1,0 +1,491 @@
+{
+  "slug": "frog-and-the-big-wiggly-feeling",
+  "date": "2026-12-09",
+  "theme": "sunny",
+  "tag": "Feelings story",
+  "title": "Frog and the Big Wiggly Feeling",
+  "title_lines": [
+    "Frog and the",
+    "Big Wiggly Feeling"
+  ],
+  "subtitle": "What to do when a feeling feels too big",
+  "blurb": "Frog's tall tower falls down and a big feeling grows. Mama Goose shows how to name it, breathe, hug and try again.",
+  "desc": "When Frog's tower falls, a big feeling grows. A story that shows children how to name a feeling, breathe, hug and try again. A 16-page web story from The Moonberry House.",
+  "pages": [
+    {
+      "text": "",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "book",
+            "x": 235,
+            "y": 590,
+            "s": 1.3,
+            "c": "#E5413B"
+          },
+          {
+            "k": "book",
+            "x": 235,
+            "y": 535,
+            "s": 1.3,
+            "c": "#4D8FE0"
+          },
+          {
+            "k": "book",
+            "x": 235,
+            "y": 480,
+            "s": 1.3,
+            "c": "#FFD23F"
+          },
+          {
+            "k": "frog",
+            "x": 110,
+            "y": 595,
+            "s": 1.9
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Frog builds a tall, tall tower. Higher, and higher, and higher!",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 105,
+            "y": 595,
+            "s": 1.8
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 595,
+            "s": 1.4,
+            "c": "#E5413B"
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 538,
+            "s": 1.4,
+            "c": "#4D8FE0"
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 481,
+            "s": 1.4,
+            "c": "#FFD23F"
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 424,
+            "s": 1.4,
+            "c": "#4FB286"
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Oh no! Crash! The tower falls down.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 105,
+            "y": 595,
+            "s": 1.8,
+            "mood": "wow"
+          },
+          {
+            "k": "book",
+            "x": 215,
+            "y": 595,
+            "s": 1.2,
+            "c": "#E5413B",
+            "rot": -20
+          },
+          {
+            "k": "book",
+            "x": 270,
+            "y": 590,
+            "s": 1.2,
+            "c": "#4D8FE0",
+            "rot": 25
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 570,
+            "s": 1.2,
+            "c": "#FFD23F",
+            "rot": 70
+          },
+          {
+            "k": "book",
+            "x": 190,
+            "y": 600,
+            "s": 1.2,
+            "c": "#4FB286",
+            "rot": -60
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Frog's face gets hot. His tummy feels tight. Something BIG is growing inside.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 520,
+            "s": 1,
+            "c": "#E5413B",
+            "r": 110
+          },
+          {
+            "k": "frog",
+            "x": 180,
+            "y": 595,
+            "s": 2.0,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Frog stomps. Frog shouts. The feeling is just too big.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 180,
+            "y": 595,
+            "s": 2.1,
+            "mood": "worried"
+          },
+          {
+            "k": "cloud",
+            "x": 90,
+            "y": 400,
+            "s": 1.5,
+            "c": "#E8B8B0"
+          },
+          {
+            "k": "cloud",
+            "x": 270,
+            "y": 420,
+            "s": 1.3,
+            "c": "#E8B8B0"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Mama Goose waddles over. She does not shout back. She sits down close.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.9,
+            "flip": true
+          },
+          {
+            "k": "frog",
+            "x": 100,
+            "y": 595,
+            "s": 1.6,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "\"That looks like a big feeling,\" she says. \"Can we give it a name?\"",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.9,
+            "flip": true
+          },
+          {
+            "k": "frog",
+            "x": 100,
+            "y": 595,
+            "s": 1.6
+          },
+          {
+            "k": "qmark",
+            "x": 180,
+            "y": 420,
+            "s": 1.2
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "\"Frustrated,\" says Frog. \"I worked so hard on that tower!\"",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 180,
+            "y": 595,
+            "s": 2.0
+          },
+          {
+            "k": "heart",
+            "x": 90,
+            "y": 430,
+            "s": 1.0,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Naming a feeling makes it a little bit smaller.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 470,
+            "s": 1,
+            "c": "#E5413B",
+            "r": 36
+          },
+          {
+            "k": "frog",
+            "x": 110,
+            "y": 595,
+            "s": 1.6
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Mama Goose shows Frog how to breathe. In through the nose, out slowly.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 180,
+            "y": 595,
+            "s": 2.0
+          }
+        ],
+        "fx": [
+          "sparkles:4"
+        ]
+      },
+      "ring": true
+    },
+    {
+      "text": "Three slow breaths. Frog's hot face cools down.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 110,
+            "y": 595,
+            "s": 1.8
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Then Mama Goose gives a big hug. Frog melts right into it.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "goose",
+            "x": 120,
+            "y": 595,
+            "s": 1.9
+          },
+          {
+            "k": "frog",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "heart",
+            "x": 190,
+            "y": 410,
+            "s": 1.5,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": [
+          "hearts:6"
+        ]
+      }
+    },
+    {
+      "text": "\"Do you want to try again?\" asks Goose. \"Yes,\" says Frog.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.8,
+            "flip": true
+          },
+          {
+            "k": "frog",
+            "x": 100,
+            "y": 595,
+            "s": 1.7
+          },
+          {
+            "k": "book",
+            "x": 190,
+            "y": 600,
+            "s": 1.0,
+            "c": "#E5413B"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Frog builds again, a little slower, with Goose's help.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 105,
+            "y": 595,
+            "s": 1.7
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "book",
+            "x": 185,
+            "y": 600,
+            "s": 1.1,
+            "c": "#E5413B"
+          },
+          {
+            "k": "book",
+            "x": 185,
+            "y": 555,
+            "s": 1.1,
+            "c": "#4D8FE0"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "The tower wobbles, but it stands. Frog feels proud and calm.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "frog",
+            "x": 105,
+            "y": 595,
+            "s": 1.8
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 595,
+            "s": 1.4,
+            "c": "#E5413B"
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 538,
+            "s": 1.4,
+            "c": "#4D8FE0"
+          },
+          {
+            "k": "book",
+            "x": 245,
+            "y": 481,
+            "s": 1.4,
+            "c": "#FFD23F"
+          }
+        ],
+        "fx": [
+          "sparkles:12",
+          "hearts:3"
+        ]
+      }
+    }
+  ],
+  "end": {
+    "line": "When a big feeling comes, name it, breathe, hug, and then try again.",
+    "button": {
+      "text": "Read: how journaling helps kids with feelings",
+      "url": "/blog/journaling-helps-kids-express-feelings"
+    }
+  },
+  "ringtop": "108%"
+}

@@ -1,0 +1,450 @@
+{
+  "slug": "feelings-have-colours",
+  "date": "2026-12-06",
+  "theme": "sunny",
+  "tag": "Feelings story",
+  "title": "Feelings Have Colours",
+  "title_lines": [
+    "Feelings",
+    "Have Colours"
+  ],
+  "subtitle": "Naming big feelings, one colour at a time",
+  "blurb": "Yellow for happy, blue for sad, red for angry, pink for loved, green for calm and purple for worried. A story that helps little ones name their feelings.",
+  "desc": "A gentle story that gives little ones colours and words for their feelings: happy, sad, angry, loved, calm and worried. A 16-page web story from The Moonberry House.",
+  "pages": [
+    {
+      "text": "",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 55,
+            "y": 590,
+            "s": 1.05
+          },
+          {
+            "k": "frog",
+            "x": 125,
+            "y": 596,
+            "s": 1.0
+          },
+          {
+            "k": "fox",
+            "x": 195,
+            "y": 590,
+            "s": 1.05
+          },
+          {
+            "k": "turtle",
+            "x": 265,
+            "y": 596,
+            "s": 0.95
+          },
+          {
+            "k": "goose",
+            "x": 330,
+            "y": 590,
+            "s": 0.85
+          }
+        ],
+        "fx": [
+          "hearts:4"
+        ]
+      }
+    },
+    {
+      "text": "Inside you there are feelings. Some are small and some are big. Colours can help us name them.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "heart",
+            "x": 180,
+            "y": 460,
+            "s": 2.6,
+            "c": "#FF9FBF"
+          },
+          {
+            "k": "bunny",
+            "x": 90,
+            "y": 595,
+            "s": 1.4
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Yellow is for happy. Bunny is bouncing and giggling.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 500,
+            "s": 1,
+            "c": "#FFD23F",
+            "r": 120
+          },
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 590,
+            "s": 2.1
+          }
+        ],
+        "fx": [
+          "sparkles:10"
+        ]
+      }
+    },
+    {
+      "text": "When you feel happy, you can smile, jump, or tell someone why.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 110,
+            "y": 590,
+            "s": 1.6
+          },
+          {
+            "k": "flower",
+            "x": 255,
+            "y": 480,
+            "s": 2.0,
+            "c": "#FFD23F"
+          }
+        ],
+        "fx": [
+          "sparkles:10"
+        ]
+      }
+    },
+    {
+      "text": "Blue is for sad. Frog feels like a rainy day inside.",
+      "scene": {
+        "bg": "rain",
+        "things": [
+          {
+            "k": "frog",
+            "x": 180,
+            "y": 595,
+            "s": 2.1,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "When you feel sad, it is okay to cry. A hug and a gentle word can help.",
+      "scene": {
+        "bg": "rain",
+        "things": [
+          {
+            "k": "frog",
+            "x": 115,
+            "y": 595,
+            "s": 1.7,
+            "mood": "worried"
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "heart",
+            "x": 190,
+            "y": 420,
+            "s": 1.2,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Red is for angry. Fox stomps his feet. Stomp, stomp, stomp!",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 500,
+            "s": 1,
+            "c": "#E5413B",
+            "r": 120
+          },
+          {
+            "k": "fox",
+            "x": 180,
+            "y": 590,
+            "s": 2.1,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Angry feelings are hot and big. Squeeze your hands tight, then let go. Take a big breath.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "fox",
+            "x": 120,
+            "y": 590,
+            "s": 1.7
+          },
+          {
+            "k": "cloud",
+            "x": 260,
+            "y": 420,
+            "s": 1.3,
+            "c": "#E8B8B0"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Pink is for loved. Mama Goose gives Little Star a big, warm hug.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "goose",
+            "x": 110,
+            "y": 590,
+            "s": 1.9
+          },
+          {
+            "k": "star",
+            "x": 255,
+            "y": 540,
+            "s": 1.4,
+            "fly": true
+          },
+          {
+            "k": "heart",
+            "x": 180,
+            "y": 380,
+            "s": 1.4,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": [
+          "hearts:6"
+        ]
+      }
+    },
+    {
+      "text": "Feeling loved is like a warm blanket. You can give love too, with a hug or a kind word.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "blanket",
+            "x": 180,
+            "y": 560,
+            "s": 1.7
+          },
+          {
+            "k": "heart",
+            "x": 100,
+            "y": 420,
+            "s": 1.1,
+            "c": "#FF9FBF"
+          },
+          {
+            "k": "heart",
+            "x": 260,
+            "y": 430,
+            "s": 1.1,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": [
+          "hearts:4"
+        ]
+      }
+    },
+    {
+      "text": "Green is for calm. Turtle moves slowly and takes deep breaths.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 545,
+            "s": 1,
+            "c": "#4FB286",
+            "r": 110
+          },
+          {
+            "k": "turtle",
+            "x": 180,
+            "y": 595,
+            "s": 2.1
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Breathe in slowly, like smelling a flower. Breathe out slowly, like blowing on soup.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 180,
+            "y": 595,
+            "s": 2.1
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      },
+      "ring": true
+    },
+    {
+      "text": "Purple is for worried. Owl has a wobbly tummy about tomorrow.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 500,
+            "s": 1,
+            "c": "#9B6FD9",
+            "r": 115
+          },
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 590,
+            "s": 2.0,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Telling someone about a worry makes it feel smaller. Who could you tell?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "owl",
+            "x": 115,
+            "y": 590,
+            "s": 1.7
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 590,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "heart",
+            "x": 190,
+            "y": 420,
+            "s": 1.1,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "You can feel more than one feeling at once, and every feeling is okay. Which colour are you today?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 50,
+            "y": 450,
+            "s": 1,
+            "c": "#FFD23F",
+            "r": 24
+          },
+          {
+            "k": "paintblob",
+            "x": 110,
+            "y": 450,
+            "s": 1,
+            "c": "#4D8FE0",
+            "r": 24
+          },
+          {
+            "k": "paintblob",
+            "x": 170,
+            "y": 450,
+            "s": 1,
+            "c": "#E5413B",
+            "r": 24
+          },
+          {
+            "k": "paintblob",
+            "x": 230,
+            "y": 450,
+            "s": 1,
+            "c": "#FF9FBF",
+            "r": 24
+          },
+          {
+            "k": "paintblob",
+            "x": 290,
+            "y": 450,
+            "s": 1,
+            "c": "#4FB286",
+            "r": 24
+          },
+          {
+            "k": "bunny",
+            "x": 130,
+            "y": 595,
+            "s": 1.6
+          },
+          {
+            "k": "fox",
+            "x": 240,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    }
+  ],
+  "end": {
+    "line": "Name it, breathe, and ask for a hug. That is how big feelings get smaller.",
+    "button": {
+      "text": "Read: colour-coding feelings",
+      "url": "/blog/colour-coding-feelings"
+    }
+  },
+  "ringtop": "108%"
+}

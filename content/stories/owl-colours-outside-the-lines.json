@@ -1,0 +1,445 @@
+{
+  "slug": "owl-colours-outside-the-lines",
+  "date": "2026-12-08",
+  "theme": "sunny",
+  "tag": "Creativity story",
+  "title": "Owl Colours Outside the Lines",
+  "title_lines": [
+    "Owl Colours",
+    "Outside the Lines"
+  ],
+  "subtitle": "A story about wobbly lines and brave colours",
+  "blurb": "Owl worries about staying inside the lines until one wobbly purple line turns into the happiest picture in the house.",
+  "desc": "A reassuring story for children who worry about colouring neatly: one wobbly line becomes a happy picture. A 16-page web story from The Moonberry House.",
+  "pages": [
+    {
+      "text": "",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 150,
+            "y": 600,
+            "s": 1.9
+          },
+          {
+            "k": "crayon",
+            "x": 250,
+            "y": 470,
+            "s": 1.8,
+            "c": "#9B6FD9",
+            "rot": 25
+          },
+          {
+            "k": "paper",
+            "x": 270,
+            "y": 400,
+            "s": 0.9,
+            "c": "#9B6FD9"
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Owl loves to colour. But Owl worries a lot about staying inside the lines.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 130,
+            "y": 600,
+            "s": 1.9,
+            "mood": "worried"
+          },
+          {
+            "k": "paper",
+            "x": 270,
+            "y": 440,
+            "s": 1.2,
+            "c": "#4FB286"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Wobble! The purple crayon slips outside the line. Oh no!",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 130,
+            "y": 600,
+            "s": 1.9,
+            "mood": "wow"
+          },
+          {
+            "k": "paper",
+            "x": 270,
+            "y": 440,
+            "s": 1.2,
+            "c": "#9B6FD9"
+          },
+          {
+            "k": "crayon",
+            "x": 215,
+            "y": 420,
+            "s": 1.6,
+            "c": "#9B6FD9",
+            "rot": 40
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Owl freezes. \"I ruined it,\" Owl whispers.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 600,
+            "s": 2.2,
+            "mood": "worried"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Mama Goose waddles over. \"Let us look at it together.\"",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 600,
+            "s": 1.8,
+            "flip": true
+          },
+          {
+            "k": "owl",
+            "x": 100,
+            "y": 600,
+            "s": 1.6
+          },
+          {
+            "k": "paper",
+            "x": 180,
+            "y": 440,
+            "s": 1.0,
+            "c": "#9B6FD9"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "\"I see a purple cloud,\" says Goose. \"Maybe it is a cloud full of magic!\"",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 600,
+            "s": 1.8,
+            "flip": true
+          },
+          {
+            "k": "cloud",
+            "x": 130,
+            "y": 400,
+            "s": 2.0,
+            "c": "#CDB8F0"
+          },
+          {
+            "k": "owl",
+            "x": 100,
+            "y": 600,
+            "s": 1.4
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Owl looks again. The wobbly line looks like a wave on the sea.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 600,
+            "s": 2.0
+          },
+          {
+            "k": "paper",
+            "x": 90,
+            "y": 440,
+            "s": 1.0,
+            "c": "#4D8FE0"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Owl adds a green sun and an orange sky. Why not?",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 100,
+            "y": 420,
+            "s": 1,
+            "c": "#4FB286",
+            "r": 40
+          },
+          {
+            "k": "paintblob",
+            "x": 230,
+            "y": 440,
+            "s": 1,
+            "c": "#FF8A3D",
+            "r": 60
+          },
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 600,
+            "s": 1.9
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Bunny peeks over. \"Wow! I have never seen a green sun!\"",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 255,
+            "y": 600,
+            "s": 1.9,
+            "flip": true,
+            "mood": "wow"
+          },
+          {
+            "k": "owl",
+            "x": 100,
+            "y": 600,
+            "s": 1.7
+          },
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 450,
+            "s": 1,
+            "c": "#4FB286",
+            "r": 44
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Nobody said the sun has to be yellow. It is Owl's picture.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 600,
+            "s": 2.1
+          },
+          {
+            "k": "flower",
+            "x": 270,
+            "y": 480,
+            "s": 1.4,
+            "c": "#9B6FD9"
+          }
+        ],
+        "fx": [
+          "hearts:3"
+        ]
+      }
+    },
+    {
+      "text": "Owl keeps going, with big, bold, wobbly colours.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 600,
+            "s": 1.9
+          },
+          {
+            "k": "crayon",
+            "x": 90,
+            "y": 470,
+            "s": 1.8,
+            "c": "#E5413B",
+            "rot": -20
+          },
+          {
+            "k": "crayon",
+            "x": 270,
+            "y": 470,
+            "s": 1.8,
+            "c": "#4D8FE0",
+            "rot": 20
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    },
+    {
+      "text": "Colouring outside the lines is how we try new ideas.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "paper",
+            "x": 100,
+            "y": 430,
+            "s": 1.1,
+            "c": "#FF8A3D"
+          },
+          {
+            "k": "paper",
+            "x": 260,
+            "y": 430,
+            "s": 1.1,
+            "c": "#9B6FD9"
+          },
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 605,
+            "s": 1.5
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Lines are a helper, not a rule.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "owl",
+            "x": 130,
+            "y": 600,
+            "s": 1.8
+          },
+          {
+            "k": "goose",
+            "x": 255,
+            "y": 600,
+            "s": 1.7,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "hearts:4"
+        ]
+      }
+    },
+    {
+      "text": "Owl hangs the picture on the wall.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "paper",
+            "x": 180,
+            "y": 330,
+            "s": 1.6,
+            "c": "#9B6FD9"
+          },
+          {
+            "k": "owl",
+            "x": 180,
+            "y": 605,
+            "s": 1.9
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "It is the happiest picture in the whole house.",
+      "scene": {
+        "bg": "craft",
+        "things": [
+          {
+            "k": "paper",
+            "x": 180,
+            "y": 350,
+            "s": 1.4,
+            "c": "#4FB286"
+          },
+          {
+            "k": "owl",
+            "x": 90,
+            "y": 605,
+            "s": 1.4
+          },
+          {
+            "k": "goose",
+            "x": 180,
+            "y": 600,
+            "s": 1.4
+          },
+          {
+            "k": "bunny",
+            "x": 270,
+            "y": 605,
+            "s": 1.4,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "hearts:6",
+          "sparkles:6"
+        ]
+      }
+    }
+  ],
+  "end": {
+    "line": "Next time, let your colours wander. It is your picture.",
+    "button": {
+      "text": "Read: when kids colour outside the lines",
+      "url": "/blog/when-kids-colour-outside-the-lines"
+    }
+  }
+}

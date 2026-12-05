@@ -1,0 +1,380 @@
+{
+  "slug": "bunny-and-the-six-colours",
+  "date": "2026-12-06",
+  "theme": "sunny",
+  "tag": "Colours story",
+  "title": "Bunny and the Six Colours",
+  "title_lines": [
+    "Bunny and the",
+    "Six Colours"
+  ],
+  "subtitle": "A colour hunt to read together",
+  "blurb": "Bunny goes on a colour hunt and finds red, orange, yellow, green, blue and purple, with a little question for you on every colour.",
+  "desc": "A gentle colour hunt for little ones: Bunny finds red, orange, yellow, green, blue and purple, with a fun question on every page. A 16-page web story from The Moonberry House.",
+  "pages": [
+    {
+      "text": "",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "rainbow",
+            "x": 180,
+            "y": 470,
+            "s": 1.0
+          },
+          {
+            "k": "bunny",
+            "x": 150,
+            "y": 585,
+            "s": 1.9
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Bunny loves colours. Today Bunny is going on a colour hunt. Will you come too?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 585,
+            "s": 2.3
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    },
+    {
+      "text": "Red! Bunny finds a big red flower.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 105,
+            "y": 585,
+            "s": 1.8
+          },
+          {
+            "k": "flower",
+            "x": 255,
+            "y": 470,
+            "s": 2.4,
+            "c": "#E5413B"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Red is a bold colour that says, \"Look at me!\" Can you find something red near you?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "flower",
+            "x": 180,
+            "y": 430,
+            "s": 3.4,
+            "c": "#E5413B"
+          },
+          {
+            "k": "bunny",
+            "x": 300,
+            "y": 590,
+            "s": 1.2,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Orange! Fox has a bright orange tail.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 70,
+            "y": 590,
+            "s": 1.2
+          },
+          {
+            "k": "fox",
+            "x": 225,
+            "y": 585,
+            "s": 2.1
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Orange is warm and friendly, like the sun going down. Can you spot something orange?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 90,
+            "y": 470,
+            "s": 1,
+            "c": "#FF8A3D",
+            "r": 46
+          },
+          {
+            "k": "fox",
+            "x": 200,
+            "y": 590,
+            "s": 2.3
+          }
+        ],
+        "fx": [
+          "sparkles:5"
+        ]
+      }
+    },
+    {
+      "text": "Yellow! Little Star glows bright yellow.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 90,
+            "y": 590,
+            "s": 1.5
+          },
+          {
+            "k": "star",
+            "x": 235,
+            "y": 520,
+            "s": 2.1,
+            "fly": true
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    },
+    {
+      "text": "Yellow is a happy colour. It makes many people smile. What yellow thing do you like?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "flower",
+            "x": 100,
+            "y": 480,
+            "s": 1.8,
+            "c": "#FFD23F"
+          },
+          {
+            "k": "flower",
+            "x": 260,
+            "y": 490,
+            "s": 1.6,
+            "c": "#FFD23F"
+          },
+          {
+            "k": "star",
+            "x": 180,
+            "y": 400,
+            "s": 1.4,
+            "fly": true
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Green! Frog sits on a green leaf.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 80,
+            "y": 590,
+            "s": 1.3
+          },
+          {
+            "k": "frog",
+            "x": 220,
+            "y": 590,
+            "s": 2.2
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Green is the colour of grass, leaves and growing things. Look out of a window. Do you see green?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 100,
+            "y": 595,
+            "s": 1.8
+          },
+          {
+            "k": "frog",
+            "x": 255,
+            "y": 595,
+            "s": 1.4,
+            "flip": true
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Blue! Bunny looks up. The big sky is blue.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 140,
+            "y": 590,
+            "s": 1.9
+          },
+          {
+            "k": "butterfly",
+            "x": 270,
+            "y": 330,
+            "s": 1.5,
+            "fly": true
+          },
+          {
+            "k": "cloud",
+            "x": 90,
+            "y": 330,
+            "s": 1.2
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Blue is calm and quiet. When you see blue, take one slow breath in and out.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "paintblob",
+            "x": 180,
+            "y": 505,
+            "s": 1,
+            "c": "#4D8FE0",
+            "r": 105
+          },
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 595,
+            "s": 1.9
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Purple! Bunny finds tiny purple flowers.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 100,
+            "y": 590,
+            "s": 1.7
+          },
+          {
+            "k": "flower",
+            "x": 230,
+            "y": 500,
+            "s": 1.6,
+            "c": "#9B6FD9"
+          },
+          {
+            "k": "flower",
+            "x": 300,
+            "y": 520,
+            "s": 1.3,
+            "c": "#9B6FD9"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Purple is rare in nature, so it feels a little bit magical. Do you have anything purple?",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "flower",
+            "x": 100,
+            "y": 470,
+            "s": 2.0,
+            "c": "#9B6FD9"
+          },
+          {
+            "k": "owl",
+            "x": 245,
+            "y": 590,
+            "s": 1.9
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    },
+    {
+      "text": "Put them all together and you get a rainbow! Red, orange, yellow, green, blue and purple.",
+      "scene": {
+        "bg": "meadow",
+        "things": [
+          {
+            "k": "rainbow",
+            "x": 180,
+            "y": 450,
+            "s": 1.15
+          },
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 595,
+            "s": 1.7
+          }
+        ],
+        "fx": [
+          "sparkles:12"
+        ]
+      }
+    }
+  ],
+  "end": {
+    "line": "Now it is your turn! Grab your crayons and colour your own rainbow.",
+    "button": {
+      "text": "Read: how to teach kids colours",
+      "url": "/blog/how-to-teach-kids-colours"
+    }
+  }
+}

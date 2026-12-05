@@ -1,7 +1,42 @@
 [
-  { "slug": "mama-goose-and-the-missing-little-star", "title": "Mama Goose and the Missing Little Star", "date": "2026-11-26" },
-  { "slug": "a-friendly-halloween", "title": "A Friendly Halloween: A Story for Little Ones", "date": "2026-11-26" },
-  { "slug": "safari-snapshots-animal-adventure", "title": "Safari Snapshots: An Animal Adventure", "date": "2026-11-26" },
-  { "slug": "my-big-vehicle-adventure", "title": "My Big Vehicle Adventure", "date": "2026-11-26" },
-  { "slug": "paint-your-peace-a-gentle-pause", "title": "Paint Your Peace: A Gentle Pause", "date": "2026-11-26" }
+  {
+    "slug": "mama-goose-and-the-missing-little-star",
+    "title": "Mama Goose and the Missing Little Star",
+    "date": "2026-11-26",
+    "tag": "Bedtime story",
+    "blurb": "A tiny star falls into a peaceful pond. Mama Goose and her woodland friends help it find its way back to the night sky.",
+    "pages": 16
+  },
+  {
+    "slug": "a-friendly-halloween",
+    "title": "A Friendly Halloween: A Story for Little Ones",
+    "date": "2026-11-26",
+    "tag": "Halloween story",
+    "blurb": "Friendly ghosts, cats, bats and pumpkins, explained the way a parent would. With a calm breathing moment and safe-fun tips.",
+    "pages": 16
+  },
+  {
+    "slug": "safari-snapshots-animal-adventure",
+    "title": "Safari Snapshots: An Animal Adventure",
+    "date": "2026-11-26",
+    "tag": "Animal adventure",
+    "blurb": "Pack your pretend binoculars and meet an elephant, giraffe, zebra, hippo, flamingo, monkey, camel and lion in four wild habitats.",
+    "pages": 16
+  },
+  {
+    "slug": "my-big-vehicle-adventure",
+    "title": "My Big Vehicle Adventure",
+    "date": "2026-11-26",
+    "tag": "Vehicle adventure",
+    "blurb": "Roads, construction sites, farms, trains, planes and boats, with counting and matching games along the way.",
+    "pages": 16
+  },
+  {
+    "slug": "paint-your-peace-a-gentle-pause",
+    "title": "Paint Your Peace: A Gentle Pause",
+    "date": "2026-11-26",
+    "tag": "For grown-ups",
+    "blurb": "A calm story for adults and teenagers about letting go, stress relief, inner peace, self-love and hope, in soft watercolour.",
+    "pages": 16
+  }
 ]

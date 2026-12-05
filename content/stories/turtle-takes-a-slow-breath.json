@@ -1,0 +1,349 @@
+{
+  "slug": "turtle-takes-a-slow-breath",
+  "date": "2026-12-08",
+  "theme": "night",
+  "tag": "Calm story",
+  "title": "Turtle Takes a Slow Breath",
+  "title_lines": [
+    "Turtle Takes",
+    "a Slow Breath"
+  ],
+  "subtitle": "Four calm breathing tricks to try together",
+  "blurb": "Bunny cannot sit still, so Turtle shares four slow-breathing tricks that make busy bodies feel calm. Try each one together.",
+  "desc": "Turtle teaches a wiggly Bunny four simple breathing tricks that help children feel calm. A 16-page web story with pauses to practise together, from The Moonberry House.",
+  "pages": [
+    {
+      "text": "",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 120,
+            "y": 585,
+            "s": 1.8
+          },
+          {
+            "k": "bunny",
+            "x": 255,
+            "y": 580,
+            "s": 1.4,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "stars:20"
+        ]
+      }
+    },
+    {
+      "text": "Bunny is wiggly and busy today. Hop, hop, hop. Bunny just cannot sit still.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 570,
+            "s": 2.2,
+            "fly": true
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Slow Turtle smiles. \"Let me show you four calm tricks.\"",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 110,
+            "y": 590,
+            "s": 1.9
+          },
+          {
+            "k": "bunny",
+            "x": 255,
+            "y": 585,
+            "s": 1.5,
+            "flip": true
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Trick one is smell the flower. Breathe in slowly through your nose.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "flower",
+            "x": 180,
+            "y": 450,
+            "s": 3.0,
+            "c": "#FF9FBF"
+          },
+          {
+            "k": "turtle",
+            "x": 100,
+            "y": 595,
+            "s": 1.3
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "In, two, three. Let your tummy fill up softly.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 180,
+            "y": 590,
+            "s": 2.1
+          }
+        ],
+        "fx": [
+          "sparkles:4"
+        ]
+      },
+      "ring": true
+    },
+    {
+      "text": "Trick two is blow on the soup. Breathe out slowly through your mouth.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "cup",
+            "x": 180,
+            "y": 470,
+            "s": 2.6
+          },
+          {
+            "k": "turtle",
+            "x": 100,
+            "y": 595,
+            "s": 1.3
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Out, two, three, four. Slow, like cooling a hot drink.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 590,
+            "s": 2.1
+          }
+        ],
+        "fx": [
+          "sparkles:4"
+        ]
+      },
+      "ring": true
+    },
+    {
+      "text": "Trick three is belly breathing. Put one hand on your tummy.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 590,
+            "s": 2.0
+          },
+          {
+            "k": "heart",
+            "x": 180,
+            "y": 360,
+            "s": 1.6,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Up goes the tummy like a balloon. Down it goes as the balloon gets small.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 110,
+            "y": 590,
+            "s": 1.6
+          },
+          {
+            "k": "bunny",
+            "x": 255,
+            "y": 585,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "heart",
+            "x": 185,
+            "y": 360,
+            "s": 1.4,
+            "c": "#FF9FBF"
+          }
+        ],
+        "fx": []
+      }
+    },
+    {
+      "text": "Trick four is squeeze and let go. Squeeze your hands tight, then let them go soft.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 120,
+            "y": 590,
+            "s": 1.8
+          },
+          {
+            "k": "bunny",
+            "x": 255,
+            "y": 585,
+            "s": 1.5,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "sparkles:6"
+        ]
+      }
+    },
+    {
+      "text": "Bunny's wiggles start to slow down. Hop... hop... hop.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 180,
+            "y": 585,
+            "s": 2.0
+          }
+        ],
+        "fx": [
+          "stars:20"
+        ]
+      }
+    },
+    {
+      "text": "Now Bunny feels calm and strong.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 130,
+            "y": 590,
+            "s": 1.9
+          },
+          {
+            "k": "turtle",
+            "x": 260,
+            "y": 595,
+            "s": 1.5,
+            "flip": true
+          }
+        ],
+        "fx": [
+          "hearts:4"
+        ]
+      }
+    },
+    {
+      "text": "You can use Turtle's tricks any time: before bed, when you feel cross, or when something feels big.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 180,
+            "y": 595,
+            "s": 2.2
+          }
+        ],
+        "fx": [
+          "sparkles:8"
+        ]
+      }
+    },
+    {
+      "text": "Let us try one now, together. Breathe in slowly... and out.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "turtle",
+            "x": 180,
+            "y": 590,
+            "s": 2.1
+          }
+        ],
+        "fx": [
+          "sparkles:4"
+        ]
+      },
+      "ring": true
+    },
+    {
+      "text": "Slow breaths are like a quiet superpower.",
+      "scene": {
+        "bg": "pond",
+        "things": [
+          {
+            "k": "bunny",
+            "x": 110,
+            "y": 590,
+            "s": 1.7
+          },
+          {
+            "k": "turtle",
+            "x": 255,
+            "y": 595,
+            "s": 1.6,
+            "flip": true
+          },
+          {
+            "k": "star",
+            "x": 180,
+            "y": 380,
+            "s": 1.2,
+            "fly": true
+          }
+        ],
+        "fx": [
+          "sparkles:10"
+        ]
+      }
+    }
+  ],
+  "end": {
+    "line": "Practise one slow breath together today. Little ones learn calm by sharing it.",
+    "button": {
+      "text": "Read: a 10-minute mindful colouring ritual",
+      "url": "/blog/mindful-colouring-10-minute-ritual"
+    }
+  },
+  "ringtop": "108%"
+}
