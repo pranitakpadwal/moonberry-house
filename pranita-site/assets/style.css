@@ -1,4 +1,4 @@
-:root{--paper:#F4F0E8;--ink:#15120F;--mute:#5F5951;--soft:#E8E2D6;--hl:#F5D547;--max:1100px;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+:root{--paper:#FFFFFF;--ink:#15120F;--mute:#5F5951;--soft:#F2F2F2;--hl:#F5D547;--max:1100px;--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
