@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://themoonberryhouse.com/web-stories/butterfly-mixes-the-colours/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Moonberry Journal</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Butterfly Mixes the Colours</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://themoonberryhouse.com/web-stories/fox-and-the-quiet-evening/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Moonberry Journal</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Fox and the Quiet Evening</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://themoonberryhouse.com/web-stories/frog-and-the-big-wiggly-feeling/</loc>
     <news:news>
       <news:publication>
